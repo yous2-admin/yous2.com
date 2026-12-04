@@ -206,35 +206,85 @@
         </div>
     </section>
 
-    <!-- Live Route & Coverage Zones -->
+   <!-- Live Route & 7-Day Schedule Table -->
     <section id="live-route" class="py-16 px-4 max-w-7xl mx-auto">
-        <div class="bg-gradient-to-r from-cardBg via-gray-900 to-cardBg border border-gray-800 rounded-3xl p-8 sm:p-10 shadow-xl">
-            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
-                <div class="max-w-2xl">
-                    <span class="text-amber-400 text-xs font-semibold tracking-widest uppercase">📍 KOLKATA POP-UP CORRIDORS</span>
-                    <h2 class="text-2xl sm:text-4xl font-bold text-white mt-2 mb-3">Where You Can Catch Us</h2>
-                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                        YouS2 Express Pop-Up operates across busy commercial hubs, residential complexes, and transit points in North &amp; East Kolkata alongside our permanent studio at Loknath Market, Baguiati.
+        <div class="bg-gradient-to-br from-cardBg via-gray-900 to-cardBg border border-gray-800 rounded-3xl p-6 sm:p-10 shadow-xl">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
+                <div>
+                    <span class="text-amber-400 text-xs font-semibold tracking-widest uppercase">📍 WEEKLY KOLKATA ROUTE PLAN</span>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-white mt-2">7-Day Location &amp; Time Schedule</h2>
+                    <p class="text-gray-400 text-sm mt-2">
+                        Check our daily morning, afternoon, and evening stops across Kolkata. Exact Google Maps pin is shared on WhatsApp before each shift.
                     </p>
-                    <div class="flex flex-wrap gap-2.5">
-                        <span class="px-3.5 py-1.5 rounded-full bg-darkBg border border-amber-500/40 text-amber-400 text-xs font-semibold">Baguiati &amp; Jagatpur</span>
-                        <span class="px-3.5 py-1.5 rounded-full bg-darkBg border border-gray-700 text-gray-300 text-xs">New Town &amp; Action Area I–III</span>
-                        <span class="px-3.5 py-1.5 rounded-full bg-darkBg border border-gray-700 text-gray-300 text-xs">Salt Lake Sector V &amp; Karunamoyee</span>
-                        <span class="px-3.5 py-1.5 rounded-full bg-darkBg border border-gray-700 text-gray-300 text-xs">Rajarhat &amp; Chinar Park</span>
-                        <span class="px-3.5 py-1.5 rounded-full bg-darkBg border border-gray-700 text-gray-300 text-xs">EM Bypass &amp; Ultadanga</span>
-                    </div>
                 </div>
+                <a href="https://wa.me/918509788421?text=Hi%20YouS2,%20please%20share%20today's%20YouS2%20Express%20Pop-Up%20live%20location." target="_blank" class="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-black font-bold px-6 py-3.5 rounded-xl text-xs shadow-lg transition shrink-0">
+                    <i class="fa-brands fa-whatsapp text-base"></i> Get Exact Live Pin Now
+                </a>
+            </div>
 
-                <div class="bg-darkBg border border-amber-500/30 rounded-2xl p-6 lg:w-80 shrink-0 text-center">
-                    <div class="w-12 h-12 rounded-full bg-emerald-500/15 text-emerald-400 text-xl flex items-center justify-center mx-auto mb-3">
-                        <i class="fa-brands fa-whatsapp"></i>
-                    </div>
-                    <h3 class="text-base font-bold text-white mb-1">Daily Stop Alerts</h3>
-                    <p class="text-xs text-gray-400 mb-4">Get real-time pin location &amp; flash pop-up combo offers directly on WhatsApp.</p>
-                    <a href="https://wa.me/918509788421?text=Hi%20YouS2,%20add%20me%20to%20Express%20Pop-Up%20daily%20location%20alerts." target="_blank" class="block w-full bg-emerald-500 hover:bg-emerald-600 text-black font-bold py-3 rounded-xl text-xs transition">
-                        Ping for Live Pin &rarr;
-                    </a>
-                </div>
+            <!-- Responsive 7-Day Schedule Table -->
+            <div class="overflow-x-auto rounded-2xl border border-gray-800 bg-darkBg/90">
+                <table class="w-full text-left border-collapse min-w-[680px]">
+                    <thead>
+                        <tr class="bg-gray-900/90 border-b border-gray-800 text-xs uppercase tracking-wider text-amber-400">
+                            <th class="py-4 px-5 font-bold">Day (বার)</th>
+                            <th class="py-4 px-5 font-bold"><i class="fa-regular fa-sun mr-1.5"></i> Morning (6:30 AM – 11:30 AM)</th>
+                            <th class="py-4 px-5 font-bold"><i class="fa-solid fa-cloud-sun mr-1.5"></i> Afternoon (2:30 PM – 5:45 PM)</th>
+                            <th class="py-4 px-5 font-bold"><i class="fa-regular fa-moon mr-1.5"></i> Evening–Night (6:30 PM – 10:00 PM)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-800/80 text-xs sm:text-sm text-gray-300">
+                        <tr class="hover:bg-cardBg/60 transition">
+                            <td class="py-4 px-5 font-bold text-white whitespace-nowrap">Monday <span class="text-gray-500 text-xs font-normal">(সোমবার)</span></td>
+                            <td class="py-4 px-5">Eco Park Gate 1 &rarr; Sector V</td>
+                            <td class="py-4 px-5">Technopolis / DLF IT Park</td>
+                            <td class="py-4 px-5">Baguiati VIP Road / Kestopur</td>
+                        </tr>
+                        <tr class="hover:bg-cardBg/60 transition">
+                            <td class="py-4 px-5 font-bold text-white whitespace-nowrap">Tuesday <span class="text-gray-500 text-xs font-normal">(মঙ্গলবার)</span></td>
+                            <td class="py-4 px-5">Rabindra Sarobar &rarr; Kalighat / Hazra</td>
+                            <td class="py-4 px-5">Jadavpur 8B Parking Zone</td>
+                            <td class="py-4 px-5">Gariahat / Golpark</td>
+                        </tr>
+                        <tr class="hover:bg-cardBg/60 transition">
+                            <td class="py-4 px-5 font-bold text-white whitespace-nowrap">Wednesday <span class="text-gray-500 text-xs font-normal">(বুধবার)</span></td>
+                            <td class="py-4 px-5">Salt Lake Central Park &rarr; Karunamoyee</td>
+                            <td class="py-4 px-5">College Street / Sealdah Zone</td>
+                            <td class="py-4 px-5">Kankurgachi / Ultadanga</td>
+                        </tr>
+                        <tr class="hover:bg-cardBg/60 transition">
+                            <td class="py-4 px-5 font-bold text-white whitespace-nowrap">Thursday <span class="text-gray-500 text-xs font-normal">(বৃহস্পতিবার)</span></td>
+                            <td class="py-4 px-5">New Town Action Area 1 &rarr; Sector V</td>
+                            <td class="py-4 px-5">Axis Mall / New Town Bus Stand</td>
+                            <td class="py-4 px-5">Shapoorji Sukhobrishti Main Gate</td>
+                        </tr>
+                        <tr class="hover:bg-cardBg/60 transition">
+                            <td class="py-4 px-5 font-bold text-white whitespace-nowrap">Friday <span class="text-gray-500 text-xs font-normal">(শুক্রবার)</span></td>
+                            <td class="py-4 px-5">Lake Town / Dum Dum Park &rarr; Nagerbazar</td>
+                            <td class="py-4 px-5">Dum Dum Station / Sinthee More</td>
+                            <td class="py-4 px-5">Diamond City North / Jessore Road</td>
+                        </tr>
+                        <tr class="hover:bg-cardBg/60 transition">
+                            <td class="py-4 px-5 font-bold text-white whitespace-nowrap">Saturday <span class="text-gray-500 text-xs font-normal">(শনিবার)</span></td>
+                            <td class="py-4 px-5">Eco Park &rarr; City Centre 2 Outer</td>
+                            <td class="py-4 px-5">South City / Jadavpur Zone</td>
+                            <td class="py-4 px-5">Ruby More / Acropolis Mall</td>
+                        </tr>
+                        <tr class="hover:bg-cardBg/60 transition">
+                            <td class="py-4 px-5 font-bold text-white whitespace-nowrap">Sunday <span class="text-gray-500 text-xs font-normal">(রবিবার)</span></td>
+                            <td class="py-4 px-5">Rabindra Sarobar / Deshapriya Park</td>
+                            <td class="py-4 px-5">Prinsep Ghat / Maidan Parking</td>
+                            <td class="py-4 px-5">New Town City Centre 2 / Chinar Park</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-gray-400">
+                <p><i class="fa-solid fa-circle-info text-amber-400 mr-1.5"></i> Note: Exact parking spots may shift slightly based on Kolkata traffic &amp; no-entry timings. Confirm live pin on WhatsApp before visiting.</p>
+                <a href="https://wa.me/918509788421?text=Hi%20YouS2,%20add%20me%20to%20Express%20Pop-Up%20nightly%20route%20alert." target="_blank" class="text-amber-400 hover:underline font-semibold whitespace-nowrap">
+                    Get Nightly Stop Alerts &rarr;
+                </a>
             </div>
         </div>
     </section>
